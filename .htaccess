@@ -1,0 +1,6 @@
+# No file lists for folders that have no index page.
+Options -Indexes
+
+# Repository and housekeeping files are not for visitors: answer 404.
+RedirectMatch 404 ^/(README\.md|\.gitignore|spam_log\.txt|command-to-preview-locally\.txt|php\.ini|.*\.code-workspace)$
+RedirectMatch 404 ^/\.github(/.*)?$
